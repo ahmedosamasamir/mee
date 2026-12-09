@@ -1,10 +1,11 @@
 {
   "files": {
-    "main.css": "/mee/static/css/main.e0c333dd.css",
-    "main.js": "/mee/static/js/main.a43e7133.js",
+    "main.css": "/mee/static/css/main.da461ac2.css",
+    "main.js": "/mee/static/js/main.4227f87a.js",
     "static/js/453.1e696f8b.chunk.js": "/mee/static/js/453.1e696f8b.chunk.js",
     "static/media/Engoy.png": "/mee/static/media/Engoy.f0f21d92c277e40ab50a.png",
     "static/media/ahmed-3d-cutout.png": "/mee/static/media/ahmed-3d-cutout.21c4c774c21a69bcb8dc.png",
+    "static/media/EgyGuide.png": "/mee/static/media/EgyGuide.194a076d0c536f5b1d47.png",
     "static/media/JobPortal.png": "/mee/static/media/JobPortal.1f35ffffa61e8c4680a9.png",
     "static/media/ElAnisCare.png": "/mee/static/media/ElAnisCare.76a6b2ec2b46c0830d10.png",
     "static/media/PlantDisease.jpg": "/mee/static/media/PlantDisease.1824454f9ce7a1cfb083.jpg",
@@ -14,15 +15,14 @@
     "static/media/NileCare.jpg": "/mee/static/media/NileCare.f756071c461166a858bd.jpg",
     "static/media/5.jpeg": "/mee/static/media/5.078a6925129210ad20e8.jpeg",
     "static/media/4.jpg": "/mee/static/media/4.66c3d1b7cdfde7594645.jpg",
-    "static/media/EgyGuide.png": "/mee/static/media/EgyGuide.7a81bef1fb07ed2589dc.png",
     "static/media/1.jpg": "/mee/static/media/1.25ab1f3e1560f938d3f9.jpg",
     "index.html": "/mee/index.html",
-    "main.e0c333dd.css.map": "/mee/static/css/main.e0c333dd.css.map",
-    "main.a43e7133.js.map": "/mee/static/js/main.a43e7133.js.map",
+    "main.da461ac2.css.map": "/mee/static/css/main.da461ac2.css.map",
+    "main.4227f87a.js.map": "/mee/static/js/main.4227f87a.js.map",
     "453.1e696f8b.chunk.js.map": "/mee/static/js/453.1e696f8b.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e0c333dd.css",
-    "static/js/main.a43e7133.js"
+    "static/css/main.da461ac2.css",
+    "static/js/main.4227f87a.js"
   ]
 }
