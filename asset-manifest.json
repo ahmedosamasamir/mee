@@ -1,25 +1,28 @@
 {
   "files": {
-    "main.css": "/mee/static/css/main.b4b2344f.css",
-    "main.js": "/mee/static/js/main.a4ada050.js",
-    "static/js/453.cd54d410.chunk.js": "/mee/static/js/453.cd54d410.chunk.js",
-    "static/media/AHMED_OSAMA_CV.pdf": "/mee/static/media/AHMED_OSAMA_CV.6936239dbcf634af88f3.pdf",
-    "static/media/1project.png": "/mee/static/media/1project.fa101463bbb331a934f5.png",
-    "static/media/me.jpg": "/mee/static/media/me.7452eccaf0bf27c40bec.jpg",
-    "static/media/2project.png": "/mee/static/media/2project.8094a05f0d5240a04a44.png",
+    "main.css": "/mee/static/css/main.e0c333dd.css",
+    "main.js": "/mee/static/js/main.a43e7133.js",
+    "static/js/453.1e696f8b.chunk.js": "/mee/static/js/453.1e696f8b.chunk.js",
+    "static/media/Engoy.png": "/mee/static/media/Engoy.f0f21d92c277e40ab50a.png",
+    "static/media/ahmed-3d-cutout.png": "/mee/static/media/ahmed-3d-cutout.21c4c774c21a69bcb8dc.png",
+    "static/media/JobPortal.png": "/mee/static/media/JobPortal.1f35ffffa61e8c4680a9.png",
+    "static/media/ElAnisCare.png": "/mee/static/media/ElAnisCare.76a6b2ec2b46c0830d10.png",
+    "static/media/PlantDisease.jpg": "/mee/static/media/PlantDisease.1824454f9ce7a1cfb083.jpg",
+    "static/media/AllTechno.png": "/mee/static/media/AllTechno.fa101463bbb331a934f5.png",
+    "static/media/logo.jpg": "/mee/static/media/logo.11db7091f9291112c46e.jpg",
+    "static/media/AHMED_OSAMA_CV.pdf": "/mee/static/media/AHMED_OSAMA_CV.56b11b29dbf8a4d20ec7.pdf",
+    "static/media/NileCare.jpg": "/mee/static/media/NileCare.f756071c461166a858bd.jpg",
+    "static/media/5.jpeg": "/mee/static/media/5.078a6925129210ad20e8.jpeg",
     "static/media/4.jpg": "/mee/static/media/4.66c3d1b7cdfde7594645.jpg",
-    "static/media/3project.png": "/mee/static/media/3project.cb5e90623f98ffd1a0f3.png",
+    "static/media/EgyGuide.png": "/mee/static/media/EgyGuide.7a81bef1fb07ed2589dc.png",
     "static/media/1.jpg": "/mee/static/media/1.25ab1f3e1560f938d3f9.jpg",
-    "static/media/3.jpg": "/mee/static/media/3.4cf1e40336fe5456c429.jpg",
-    "static/media/2.jpg": "/mee/static/media/2.322b2ee7b1dad2bd4c67.jpg",
-    "static/media/logo.jpg": "/mee/static/media/logo.9d5041e75ca3a4d0a3d5.jpg",
     "index.html": "/mee/index.html",
-    "main.b4b2344f.css.map": "/mee/static/css/main.b4b2344f.css.map",
-    "main.a4ada050.js.map": "/mee/static/js/main.a4ada050.js.map",
-    "453.cd54d410.chunk.js.map": "/mee/static/js/453.cd54d410.chunk.js.map"
+    "main.e0c333dd.css.map": "/mee/static/css/main.e0c333dd.css.map",
+    "main.a43e7133.js.map": "/mee/static/js/main.a43e7133.js.map",
+    "453.1e696f8b.chunk.js.map": "/mee/static/js/453.1e696f8b.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b4b2344f.css",
-    "static/js/main.a4ada050.js"
+    "static/css/main.e0c333dd.css",
+    "static/js/main.a43e7133.js"
   ]
 }
